@@ -7,6 +7,20 @@
 Newest first. Each `## vX.Y` section becomes a GitHub release (zip and
 Setup.exe) and is shipped in the package as DIALFISH\DIALFISH.RLN.
 
+## v0.2.1 (2026-12-25) The Dialsoft installer
+
+> The same installer as DIALMENU, with the animated logo
+
+- New installer and uninstaller: animated Dialsoft logo, live checks of the
+  folder, a progress bar, and a last page that says what to do next.
+- It finds the BBS on other drives, and notices by itself when you shut the
+  BBS down.
+- Updates keep what you changed in DIALFISH.MSG. The old file is saved in
+  DIALFISH\BACKUP as well.
+- Uninstall from Windows Settings > Apps. Players and records stay unless
+  you tick the box to delete them.
+- The game itself is the same as v0.2.
+
 ## v0.2 (2026-12-25) Turn it up
 
 > ANSI music and sound effects for everybody, and a lake that is never quiet

@@ -1,4 +1,4 @@
-DIALFISH  Reel Thunder for The Major BBS v10              Install Guide  v0.2
+DIALFISH  Reel Thunder for The Major BBS v10              Install Guide v0.2.1
 ==============================================================================
 
 A multiplayer fishing game in ANSI.  Everybody fishes the same lakes.
@@ -6,12 +6,12 @@ By Marc (Dialsoft) and Claude (Anthropic AI).
 
 WHAT YOU NEED
 - The Major BBS v10 (default folder C:\BBSV10).
-- Nothing else.  DIALFISH installs no runtimes and no registry entries.
+- Nothing else.  No runtimes; one entry in Settings > Apps.
 - Callers need ANSI turned on (any ANSI-BBS terminal; RIP terminals too).
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALFISH-v0.2-Setup.exe.
+2. Double-click DIALFISH-v0.2.1-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.  The installer will
@@ -20,7 +20,7 @@ OPTION A: INSTALLER (easiest)
 
 OPTION B: ZIP
 1. Shut the BBS down completely.
-2. Unzip DIALFISH-v0.2.zip into C:\BBSV10, keeping folders.
+2. Unzip DIALFISH-v0.2.1.zip into C:\BBSV10, keeping folders.
 3. Add the game to a menu (see below) and start the BBS.
 
 ADD IT TO A MENU
@@ -35,7 +35,8 @@ In C:\BBSV10 (the BBS only looks for modules here):
     DIALFISH.MSG   options and text (the BBS builds DIALFISH.MCV from it)
 In C:\BBSV10\DIALFISH:
     DIALFISH.TXT   this guide        DIALFISH.RLN  release notes
-    DIALFISH-Uninstall.exe           uninstaller (installer version only)
+    DIALMRG.EXE   carries your edits of DIALFISH.MSG over on an update
+    DIALUNIN.EXE  uninstaller, DIALINST.LOG what Setup did (installer only)
 Created by the game (in C:\BBSV10\DIALFISH):
     DIALFISH.DAT   players           DIALFISH.WLD  records, news, swap meet
     DIALFISH.CFG   settings          DIALFISH.LOG  visits, only if turned on
@@ -97,7 +98,7 @@ IF SOMETHING IS WRONG
   the volume settings on setup screen 3 only turn it on (1-100) or off (0).
 
 UNINSTALL
-Run C:\BBSV10\DIALFISH\DIALFISH-Uninstall.exe with the BBS shut down, or
+Settings > Apps > DIALFISH > Uninstall, with the BBS shut down, or
 delete the files listed above.  Remove the menu page.
 
 SOURCES
