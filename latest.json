@@ -1,0 +1,14 @@
+{
+  "name": "DIALFISH",
+  "description": "Reel Thunder: a multiplayer fishing game in ANSI for The Major BBS v10",
+  "version": "0.1",
+  "tag": "DIALFISH-v0.1",
+  "published": "2026-12-25",
+  "setup": "https://github.com/Dialsoft/dialfish-releases/releases/download/DIALFISH-v0.1/DIALFISH-v0.1-Setup.exe",
+  "setup_size": 321964,
+  "zip": "https://github.com/Dialsoft/dialfish-releases/releases/download/DIALFISH-v0.1/DIALFISH-v0.1.zip",
+  "zip_size": 172775,
+  "release": "https://github.com/Dialsoft/dialfish-releases/releases/tag/DIALFISH-v0.1",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialfish-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialfish-releases/main/INSTALL.TXT"
+}
