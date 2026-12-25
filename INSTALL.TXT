@@ -1,4 +1,4 @@
-DIALFISH  Reel Thunder for The Major BBS v10              Install Guide  v0.1
+DIALFISH  Reel Thunder for The Major BBS v10              Install Guide  v0.2
 ==============================================================================
 
 A multiplayer fishing game in ANSI.  Everybody fishes the same lakes.
@@ -11,7 +11,7 @@ WHAT YOU NEED
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALFISH-v0.1-Setup.exe.
+2. Double-click DIALFISH-v0.2-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.  The installer will
@@ -20,7 +20,7 @@ OPTION A: INSTALLER (easiest)
 
 OPTION B: ZIP
 1. Shut the BBS down completely.
-2. Unzip DIALFISH-v0.1.zip into C:\BBSV10, keeping folders.
+2. Unzip DIALFISH-v0.2.zip into C:\BBSV10, keeping folders.
 3. Add the game to a menu (see below) and start the BBS.
 
 ADD IT TO A MENU
@@ -54,11 +54,17 @@ bottom line always shows the keys that make sense, and ? explains it all.
     N  sound                 V  colors, effects, sound
 
 MUSIC AND SOUND
-The game asks each terminal what it can play and sends nothing until it
-answers.  DialComm and current versions of SyncTERM play everything; older
-SyncTERMs play the melody as ANSI music.  Other terminals that play ANSI
-music don't answer the question: press V, then 4 to choose a player and 5 to
-hear a test.  If letters appear on the screen, choose another player.
+DialComm and current versions of SyncTERM play everything: music with bass,
+chords and drums, and effects in stereo.  Every other program with ANSI music
+plays the same tunes and every effect on one voice.
+
+The game asks each terminal what it can play.  Many programs with ANSI music
+don't answer, so they stay silent until the caller does the sound check: S on
+the title screen (or V, then 5, on a lake).  It plays a short tune four ways
+and asks "did you hear it?".  Y, and it is remembered for good.
+    N  music and effects, effects only, or off
+In the terminal program, ANSI music must be switched on.  Setup screen 3 has
+the volumes, and a switch for the sounds of nature.
 
 MONEY
 All money in the game is play money.  "Dollars per credit" on setup screen 2
@@ -85,8 +91,10 @@ IF SOMETHING IS WRONG
 - A caller sees broken colors: V, then 1, for 16 colors.
 - A caller has a slow line: V, then 2, for fewer effects.  "Time to hook" on
   setup screen 1 gives everybody more time when a fish bites.
-- Letters or numbers appear with the music: N turns sound off; V, then 4,
-  chooses another player.
+- Letters or numbers appear with the music: N turns sound off; V, then 5,
+  finds the right player.
+- No sound: S on the title screen.  ANSI music has no volume of its own, so
+  the volume settings on setup screen 3 only turn it on (1-100) or off (0).
 
 UNINSTALL
 Run C:\BBSV10\DIALFISH\DIALFISH-Uninstall.exe with the BBS shut down, or
